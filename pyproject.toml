@@ -1,3 +1,7 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
 [project]
 name = "snowflake-retail-analytics"
 version = "1.0.0"
@@ -6,6 +10,9 @@ dependencies = ["snowflake-connector-python[pandas]>=3.12", "dbt-snowflake~=1.10
 
 [project.optional-dependencies]
 dev = ["pytest", "ruff", "sqlfluff>=3"]
+
+[tool.setuptools]
+packages = ["ingest", "mcp_server"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
