@@ -1,0 +1,16 @@
+# Key-pair auth only; all connection details come from the environment (see ../.env.example).
+retail:
+  target: dev
+  outputs:
+    dev:
+      type: snowflake
+      account: "{{ env_var('SNOWFLAKE_ACCOUNT') }}"
+      user: "{{ env_var('SNOWFLAKE_USER') }}"
+      authenticator: snowflake_jwt
+      private_key_path: "{{ env_var('SNOWFLAKE_PRIVATE_KEY_PATH') }}"
+      role: TRANSFORMER
+      warehouse: TRANSFORM_WH
+      database: RETAIL
+      schema: STAGING
+      threads: 4
+      query_tag: retail-elt:dbt

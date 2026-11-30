@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: stg_order_lines
+    description: >
+      Typed invoice lines. Removes the December 2010 overlap between the two source extracts and flags
+      exact duplicate lines. Grain: one delivered line.
+    columns:
+      - name: order_line_id
+        description: Stable key from (extract, batch month, file row). Survives re-loads of the same month.
+        data_tests: [unique, not_null]
+      - name: invoice_no
+        data_tests: [not_null]
+      - name: invoice_ts
+        description: Parsed invoice timestamp. A failed parse would be NULL, so not_null doubles as a format check.
+        data_tests: [not_null]
+      - name: quantity
+        data_tests: [not_null]
+      - name: unit_price
+        data_tests: [not_null]
+      - name: stock_code
+        data_tests: [not_null]
+      - name: line_type
+        data_tests:
+          - accepted_values:
+              arguments:
+                values: ['product', 'non_product']
+      - name: customer_id
+        description: NULL for guest checkouts (no customer account), a known gap in the source.

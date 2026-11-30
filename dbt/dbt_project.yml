@@ -1,0 +1,39 @@
+name: retail
+version: "1.0.0"
+profile: retail
+config-version: 2
+
+model-paths: ["models"]
+snapshot-paths: ["snapshots"]
+macro-paths: ["macros"]
+test-paths: ["tests"]
+analysis-paths: ["analyses"]
+clean-targets: ["target", "dbt_packages"]
+
+flags:
+  require_explicit_package_overrides_for_builtin_materializations: true
+
+vars:
+  # business rule: rows with these stock codes are fees, postage or manual adjustments, not products
+  product_code_regex: '^[0-9]{5}[A-Z]{0,2}$'
+
+models:
+  retail:
+    +persist_docs: {relation: true, columns: true}
+    staging:
+      +schema: STAGING
+      +materialized: table
+    intermediate:
+      +schema: STAGING
+      +materialized: view
+    marts:
+      +schema: MARTS
+      +materialized: table
+
+snapshots:
+  retail:
+    +schema: SNAPSHOTS
+
+tests:
+  retail:
+    +store_failures: false

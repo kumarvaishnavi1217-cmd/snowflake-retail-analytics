@@ -1,0 +1,44 @@
+{
+  "snowflake": {
+    "raw_rows": 1067371,
+    "raw_months": 25,
+    "overlap_rows_removed": 22523,
+    "staging_rows": 1044848,
+    "exact_duplicate_lines": 11812,
+    "fact_rows": 1033036,
+    "lines_without_customer_pct": 22.8,
+    "cancellation_lines": 19104,
+    "non_product_lines": 5980,
+    "customers": 5942,
+    "products": 4707,
+    "product_versions": 19627,
+    "products_with_history": 3247,
+    "net_revenue_gbp": 18855533.68
+  },
+  "dbt": {
+    "last_invocation": "9f7b266e-92ea-4433-85db-aab1228e0d5f",
+    "elapsed_s": 49.0,
+    "test": {
+      "pass": 29
+    },
+    "model": {
+      "success": 6
+    },
+    "snapshot": {
+      "success": 1
+    }
+  },
+  "airflow": {
+    "runs": 25,
+    "succeeded": 25,
+    "first_month": "2009-12",
+    "last_month": "2011-12",
+    "run_seconds_median": 35.6,
+    "run_seconds_max": 1644.1,
+    "max_try_number_by_task": {
+      "dbt_build": 1,
+      "load_raw": 3,
+      "publish_semantic_view": 1
+    }
+  }
+}

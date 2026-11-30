@@ -1,0 +1,17 @@
+.env
+*.p8
+*.pem
+data/raw/
+data/landing/
+infra/.terraform/
+infra/terraform.tfvars
+infra/*.tfstate*
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/.user.yml
+airflow/airflow_home/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.log

@@ -1,0 +1,14 @@
+snapshots:
+  - name: snap_product
+    relation: ref('int_product_attributes')
+    description: >
+      SCD type 2 history of product description and list price. Run after every monthly load, so the
+      backfill replays the history month by month. Validity uses business time (last_seen_ts), not run time.
+    config:
+      schema: SNAPSHOTS
+      unique_key: stock_code
+      strategy: check
+      check_cols: [description, list_price]
+      updated_at: last_seen_ts
+      dbt_valid_to_current: "to_timestamp_ntz('9999-12-31 00:00:00')"
+      hard_deletes: ignore

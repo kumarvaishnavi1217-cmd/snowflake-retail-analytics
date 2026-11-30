@@ -1,0 +1,22 @@
+{
+  "month_reloaded": "2010-11",
+  "load": {
+    "month": "2010-11",
+    "rows_expected": 78015,
+    "rows_loaded": 78015
+  },
+  "dbt_build_ok": true,
+  "before": {
+    "raw_rows": 1067371,
+    "fact_rows": 1033036,
+    "net_revenue": "18855533.68",
+    "snapshot_rows": 19627
+  },
+  "after": {
+    "raw_rows": 1067371,
+    "fact_rows": 1033036,
+    "net_revenue": "18855533.68",
+    "snapshot_rows": 19627
+  },
+  "identical": true
+}

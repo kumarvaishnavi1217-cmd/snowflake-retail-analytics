@@ -1,0 +1,46 @@
+version: 2
+
+models:
+  - name: fct_order_lines
+    description: Star-schema fact. Grain = one invoice line (exact duplicates excluded). Incremental by batch month.
+    columns:
+      - name: order_line_id
+        data_tests: [unique, not_null]
+      - name: invoice_date
+        data_tests:
+          - not_null
+          - relationships:
+              arguments: {to: ref('dim_date'), field: date_day}
+      - name: customer_id
+        description: Masked (SHA-256) for every role except TRANSFORMER.
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_customer'), field: customer_id}
+      - name: product_sk
+        description: Product version valid at invoice time (as-of join on the SCD2 dimension).
+        data_tests:
+          - relationships:
+              arguments: {to: ref('dim_product'), field: product_sk}
+      - name: line_amount
+        data_tests: [not_null]
+
+  - name: dim_customer
+    columns:
+      - name: customer_id
+        description: Masked (SHA-256) for every role except TRANSFORMER.
+        data_tests: [unique, not_null]
+      - name: cohort_month
+        data_tests: [not_null]
+
+  - name: dim_product
+    description: SCD type 2 product dimension (one row per product version).
+    columns:
+      - name: product_sk
+        data_tests: [unique, not_null]
+      - name: stock_code
+        data_tests: [not_null]
+
+  - name: dim_date
+    columns:
+      - name: date_day
+        data_tests: [unique, not_null]

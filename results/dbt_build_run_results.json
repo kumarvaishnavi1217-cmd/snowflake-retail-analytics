@@ -1,0 +1,1113 @@
+{
+ "metadata": {
+  "dbt_schema_version": "https://schemas.getdbt.com/dbt/run-results/v6.json",
+  "dbt_version": "1.12.7",
+  "generated_at": "2026-11-30T19:02:31.946791Z",
+  "invocation_id": "9f7b266e-92ea-4433-85db-aab1228e0d5f",
+  "invocation_started_at": "2026-11-30T19:01:41.799821Z",
+  "env": {}
+ },
+ "results": [
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:47.338938Z",
+     "completed_at": "2026-11-30T19:01:47.353681Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:47.364194Z",
+     "completed_at": "2026-11-30T19:01:48.043135Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.7294418811798096,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013dba"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.source_not_null_raw_order_lines_invoice.5dc5c1287e",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:47.323790Z",
+     "completed_at": "2026-11-30T19:01:47.345758Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:47.346142Z",
+     "completed_at": "2026-11-30T19:01:48.044600Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.7311599254608154,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013dbe"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.source_not_null_raw_order_lines__batch_month.161b3c5c82",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:47.315675Z",
+     "completed_at": "2026-11-30T19:01:47.359834Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:47.365343Z",
+     "completed_at": "2026-11-30T19:01:51.913781Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 4.601146221160889,
+   "adapter_response": {
+    "_message": "SUCCESS 761",
+    "code": "SUCCESS",
+    "rows_affected": 761,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013db6",
+    "rows_inserted": 761,
+    "rows_deleted": 0,
+    "rows_updated": 0,
+    "rows_duplicates": 0
+   },
+   "message": "SUCCESS 761",
+   "failures": null,
+   "unique_id": "model.retail.dim_date",
+   "compiled": true,
+   "relation_name": "RETAIL.MARTS.dim_date",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:51.923882Z",
+     "completed_at": "2026-11-30T19:01:51.946325Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:51.946775Z",
+     "completed_at": "2026-11-30T19:01:52.584150Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.6622967720031738,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013dd2"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_dim_date_date_day.e3f312efb2",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:51.934015Z",
+     "completed_at": "2026-11-30T19:01:51.949104Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:51.949593Z",
+     "completed_at": "2026-11-30T19:01:52.589032Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.6664519309997559,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013dce"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.unique_dim_date_date_day.d56fd19199",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:48.047231Z",
+     "completed_at": "2026-11-30T19:01:48.049914Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:48.050187Z",
+     "completed_at": "2026-11-30T19:01:56.825886Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 8.779508829116821,
+   "adapter_response": {
+    "_message": "SUCCESS 1044848",
+    "code": "SUCCESS",
+    "rows_affected": 1044848,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013dc2",
+    "rows_inserted": 1044848,
+    "rows_deleted": 0,
+    "rows_updated": 0,
+    "rows_duplicates": 0
+   },
+   "message": "SUCCESS 1044848",
+   "failures": null,
+   "unique_id": "model.retail.stg_order_lines",
+   "compiled": true,
+   "relation_name": "RETAIL.STAGING.stg_order_lines",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:56.867196Z",
+     "completed_at": "2026-11-30T19:01:56.878774Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:56.879424Z",
+     "completed_at": "2026-11-30T19:01:57.478381Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.63926100730896,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013dee"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_stg_order_lines_invoice_no.bd56ccd1f0",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:56.873179Z",
+     "completed_at": "2026-11-30T19:01:56.879101Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:56.880859Z",
+     "completed_at": "2026-11-30T19:01:57.480173Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.6397750377655029,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013de6"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_stg_order_lines_invoice_ts.2f68c2d31f",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:56.841889Z",
+     "completed_at": "2026-11-30T19:01:56.882059Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:56.882719Z",
+     "completed_at": "2026-11-30T19:01:57.501842Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.6642727851867676,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013dea"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.accepted_values_stg_order_lines_line_type__product__non_product.cf74652fb0",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:56.862236Z",
+     "completed_at": "2026-11-30T19:01:56.882319Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:56.883985Z",
+     "completed_at": "2026-11-30T19:01:57.698400Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.8598141670227051,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013de2"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.assert_raw_rows_reconcile_to_staging",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:57.494144Z",
+     "completed_at": "2026-11-30T19:01:57.502724Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:57.503454Z",
+     "completed_at": "2026-11-30T19:01:57.725744Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.2390129566192627,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013df6"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_stg_order_lines_quantity.e176920f51",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:57.488061Z",
+     "completed_at": "2026-11-30T19:01:57.502935Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:57.504566Z",
+     "completed_at": "2026-11-30T19:01:57.729973Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.24388885498046875,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013dfa"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_stg_order_lines_order_line_id.52b511774a",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:57.506677Z",
+     "completed_at": "2026-11-30T19:01:57.512437Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:57.512722Z",
+     "completed_at": "2026-11-30T19:01:57.745153Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.23920059204101562,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013df2"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_stg_order_lines_stock_code.cb8a229568",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:57.704455Z",
+     "completed_at": "2026-11-30T19:01:57.716560Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:57.717168Z",
+     "completed_at": "2026-11-30T19:01:57.996880Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.2939116954803467,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013e02"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_stg_order_lines_unit_price.9e19129060",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:57.731468Z",
+     "completed_at": "2026-11-30T19:01:57.738948Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:57.739311Z",
+     "completed_at": "2026-11-30T19:01:58.028575Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.2997250556945801,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013dfe"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.unique_stg_order_lines_order_line_id.b8e1ca931e",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:58.040357Z",
+     "completed_at": "2026-11-30T19:01:58.044640Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:58.047628Z",
+     "completed_at": "2026-11-30T19:02:00.201542Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 2.1664187908172607,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013e0e"
+   },
+   "message": "SUCCESS 1",
+   "failures": null,
+   "unique_id": "model.retail.int_product_attributes",
+   "compiled": true,
+   "relation_name": "RETAIL.STAGING.int_product_attributes",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:01:58.036837Z",
+     "completed_at": "2026-11-30T19:01:58.044181Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:01:58.044998Z",
+     "completed_at": "2026-11-30T19:02:02.059711Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 4.025405168533325,
+   "adapter_response": {
+    "_message": "SUCCESS 5942",
+    "code": "SUCCESS",
+    "rows_affected": 5942,
+    "query_id": "01c8c355-0209-b244-0005-bdea00013e0a",
+    "rows_inserted": 5942,
+    "rows_deleted": 0,
+    "rows_updated": 0,
+    "rows_duplicates": 0
+   },
+   "message": "SUCCESS 5942",
+   "failures": null,
+   "unique_id": "model.retail.dim_customer",
+   "compiled": true,
+   "relation_name": "RETAIL.MARTS.dim_customer",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:02.064579Z",
+     "completed_at": "2026-11-30T19:02:02.076706Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:02.077990Z",
+     "completed_at": "2026-11-30T19:02:03.064027Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 1.0010387897491455,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013e32"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_dim_customer_cohort_month.33d3bfc850",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:02.068834Z",
+     "completed_at": "2026-11-30T19:02:02.076465Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:02.077102Z",
+     "completed_at": "2026-11-30T19:02:03.112813Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 1.049490213394165,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013e3e"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_dim_customer_customer_id.9775012dfc",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:02.072392Z",
+     "completed_at": "2026-11-30T19:02:02.076921Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:02.079242Z",
+     "completed_at": "2026-11-30T19:02:03.272666Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 1.2090842723846436,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013e42"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.unique_dim_customer_customer_id.b42affccd1",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:00.206178Z",
+     "completed_at": "2026-11-30T19:02:00.209215Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:00.209601Z",
+     "completed_at": "2026-11-30T19:02:09.015671Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 8.810696363449097,
+   "adapter_response": {
+    "_message": "SUCCESS 0",
+    "code": "SUCCESS",
+    "rows_affected": 0,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013e66"
+   },
+   "message": "SUCCESS 0",
+   "failures": null,
+   "unique_id": "snapshot.retail.snap_product",
+   "compiled": true,
+   "relation_name": "RETAIL.SNAPSHOTS.snap_product",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:09.025790Z",
+     "completed_at": "2026-11-30T19:02:09.029952Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:09.030583Z",
+     "completed_at": "2026-11-30T19:02:12.150628Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 3.1261630058288574,
+   "adapter_response": {
+    "_message": "SUCCESS 19627",
+    "code": "SUCCESS",
+    "rows_affected": 19627,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013e6e",
+    "rows_inserted": 19627,
+    "rows_deleted": 0,
+    "rows_updated": 0,
+    "rows_duplicates": 0
+   },
+   "message": "SUCCESS 19627",
+   "failures": null,
+   "unique_id": "model.retail.dim_product",
+   "compiled": true,
+   "relation_name": "RETAIL.MARTS.dim_product",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:12.162178Z",
+     "completed_at": "2026-11-30T19:02:12.180585Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:12.183427Z",
+     "completed_at": "2026-11-30T19:02:12.492209Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.33489203453063965,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013e8a"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_dim_product_product_sk.271feb5417",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:12.167865Z",
+     "completed_at": "2026-11-30T19:02:12.180315Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:12.182119Z",
+     "completed_at": "2026-11-30T19:02:12.526031Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.368361234664917,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013e86"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_dim_product_stock_code.31a706c186",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:12.173087Z",
+     "completed_at": "2026-11-30T19:02:12.180018Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:12.180825Z",
+     "completed_at": "2026-11-30T19:02:12.529858Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.3714408874511719,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013e7e"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.unique_dim_product_product_sk.2248c4335c",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:12.159519Z",
+     "completed_at": "2026-11-30T19:02:12.183209Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:12.184602Z",
+     "completed_at": "2026-11-30T19:02:12.565654Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.408998966217041,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013e82"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.assert_scd2_versions_are_contiguous",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "success",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:12.567848Z",
+     "completed_at": "2026-11-30T19:02:12.579039Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:12.579420Z",
+     "completed_at": "2026-11-30T19:02:29.296858Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 16.729734897613525,
+   "adapter_response": {
+    "_message": "SUCCESS 76584",
+    "code": "SUCCESS",
+    "rows_affected": 76584,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013eaa",
+    "rows_inserted": 76584,
+    "rows_deleted": 0,
+    "rows_updated": 0,
+    "rows_duplicates": 0
+   },
+   "message": "SUCCESS 76584",
+   "failures": null,
+   "unique_id": "model.retail.fct_order_lines",
+   "compiled": true,
+   "relation_name": "RETAIL.MARTS.fct_order_lines",
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:29.313988Z",
+     "completed_at": "2026-11-30T19:02:29.324915Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:29.325578Z",
+     "completed_at": "2026-11-30T19:02:29.834654Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.5270898342132568,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013ec6"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.assert_sold_product_lines_have_a_version",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:29.316607Z",
+     "completed_at": "2026-11-30T19:02:29.325370Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:29.328057Z",
+     "completed_at": "2026-11-30T19:02:29.852893Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 0.5449647903442383,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013eca"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_fct_order_lines_invoice_date.7392b894f2",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:29.320396Z",
+     "completed_at": "2026-11-30T19:02:29.326818Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:29.329020Z",
+     "completed_at": "2026-11-30T19:02:29.978822Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 0.6705789566040039,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013ece"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_fct_order_lines_line_amount.6143b37eff",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:29.310894Z",
+     "completed_at": "2026-11-30T19:02:29.325191Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:29.327056Z",
+     "completed_at": "2026-11-30T19:02:30.004588Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 0.6973459720611572,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013ed2"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.assert_fact_reconciles_to_staging",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:29.838894Z",
+     "completed_at": "2026-11-30T19:02:29.848436Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:29.849000Z",
+     "completed_at": "2026-11-30T19:02:30.673151Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.835421085357666,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013ed6"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.not_null_fct_order_lines_order_line_id.431b310cb7",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:30.006741Z",
+     "completed_at": "2026-11-30T19:02:30.018264Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:30.018520Z",
+     "completed_at": "2026-11-30T19:02:31.025588Z"
+    }
+   ],
+   "thread_id": "Thread-1 (worker)",
+   "execution_time": 1.0195293426513672,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013ee2"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.relationships_fct_order_lines_product_sk__product_sk__ref_dim_product_.803e0d1f9b",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:29.981684Z",
+     "completed_at": "2026-11-30T19:02:29.998902Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:29.999303Z",
+     "completed_at": "2026-11-30T19:02:31.027740Z"
+    }
+   ],
+   "thread_id": "Thread-4 (worker)",
+   "execution_time": 1.0469141006469727,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013ede"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.relationships_fct_order_lines_invoice_date__date_day__ref_dim_date_.6e8dd6ec6a",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:30.677571Z",
+     "completed_at": "2026-11-30T19:02:30.688311Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:30.688776Z",
+     "completed_at": "2026-11-30T19:02:31.052726Z"
+    }
+   ],
+   "thread_id": "Thread-3 (worker)",
+   "execution_time": 0.37636590003967285,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013ee6"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.unique_fct_order_lines_order_line_id.89d8ef452c",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  },
+  {
+   "status": "pass",
+   "timing": [
+    {
+     "name": "compile",
+     "started_at": "2026-11-30T19:02:29.857034Z",
+     "completed_at": "2026-11-30T19:02:29.875992Z"
+    },
+    {
+     "name": "execute",
+     "started_at": "2026-11-30T19:02:29.876395Z",
+     "completed_at": "2026-11-30T19:02:31.088644Z"
+    }
+   ],
+   "thread_id": "Thread-2 (worker)",
+   "execution_time": 1.2327039241790771,
+   "adapter_response": {
+    "_message": "SUCCESS 1",
+    "code": "SUCCESS",
+    "rows_affected": 1,
+    "query_id": "01c8c356-0209-b244-0005-bdea00013eda"
+   },
+   "message": null,
+   "failures": 0,
+   "unique_id": "test.retail.relationships_fct_order_lines_customer_id__customer_id__ref_dim_customer_.052d333fe7",
+   "compiled": true,
+   "relation_name": null,
+   "batch_results": null,
+   "overload_results": null
+  }
+ ],
+ "elapsed_time": 48.9513840675354
+}
